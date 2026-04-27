@@ -1,0 +1,32 @@
+#BINARY SEARCH 
+#LIST HAS TO BE SORTED IN ORDER TO SEARCH THROUGH
+
+def binary_search(list, target:int, test:bool):
+    low = 0 
+    high = len(list) - 1 
+    FOUND = False 
+
+    while not FOUND:
+        midpoint = (low + high) // 2 
+
+        if list[midpoint] == target:
+            FOUND = True 
+            print('FOUND AT INDEX', midpoint)
+            break
+
+        elif list[midpoint] > target:
+            high = midpoint - 1
+
+        elif list[midpoint] < target:
+            low = midpoint + 1 
+
+        if test:
+            print('midpoint:', list[midpoint], '\ntop:', list[high], '\nbottom:', list[low], '\n list:', list[int(low):int(high)])
+        
+    if not FOUND:
+        print('TARGET_NOT_FOUND')
+
+#TESTING 
+
+num_list = [3, 5, 9, 10, 14, 16, 17, 21, 24, 26, 28, 30, 42, 44, 50, 51]
+binary_search(num_list, 17, True)

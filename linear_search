@@ -1,7 +1,7 @@
-unsorted_num_list = [3, 1, 4, 1, 5, 9, 54, 243, 22, 44, 36 , 31, 56, 78, 90, 12, 34, 67, 89, 23, 45, 67, 89, 90]
- 
 #LINEAR SEARCH 
 
+unsorted_num_list = [3, 1, 4, 1, 5, 9, 54, 243, 22, 44, 36 , 31, 56, 78, 90, 12, 34, 67, 89, 23, 45, 67, 89, 90]
+ 
 def linear_search(list, target):
     Found = False
     for i in range(len(list)):
@@ -14,6 +14,5 @@ def linear_search(list, target):
         print('TARGET_NOT_FOUND')
 
 #TESTING 
-
 linear_search(unsorted_num_list, 69)
 
