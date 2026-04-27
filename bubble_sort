@@ -1,0 +1,19 @@
+#BUBBLE SORT 
+def bubble_sort(list):
+    swapped = True 
+    for i in range(len(list)-1):
+        print(list)
+        if swapped:
+            swapped = False
+            for j in range(len(list) - 1 - i):
+                if list[j] > list[j+1]:
+                    list[j], list[j+1] = list[j+1], list[j]
+                    swapped = True 
+        elif not swapped:
+            break
+    return list
+
+    
+#TESTING 
+unsorted_list = [1,1,2,5,3,9,4,1]
+print(bubble_sort(unsorted_list))
