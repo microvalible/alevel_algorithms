@@ -1,3 +1,19 @@
-from lists import unsorted_num_list, sorted_num_list
+unsorted_num_list = [3, 1, 4, 1, 5, 9, 54, 243, 22, 44, 36 , 31, 56, 78, 90, 12, 34, 67, 89, 23, 45, 67, 89, 90]
  
- 
+#LINEAR SEARCH 
+
+def linear_search(list, target):
+    Found = False
+    for i in range(len(list)):
+        print(list[i])
+        if list[i] == target:
+            Found = True 
+            print('FOUND_TARGET:', target, '\nINDEX: ', i )
+            return i, target 
+    if Found == False:
+        print('TARGET_NOT_FOUND')
+
+#TESTING 
+
+linear_search(unsorted_num_list, 69)
+
